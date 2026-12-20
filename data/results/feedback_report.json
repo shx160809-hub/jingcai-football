@@ -1,16 +1,16 @@
 {
-  "date": "20261209",
-  "generated_at": "2026-12-09T03:26:32.632188",
+  "date": "20261220",
+  "generated_at": "2026-12-20T04:02:05.424309",
   "archive": {
-    "date": "20261208",
+    "date": "20261219",
     "n_archived": 0
   },
   "metrics": {
-    "n_matches": 9007,
-    "log_loss": 1.01255247815916,
-    "brier_score": 0.20162998097960844,
-    "rps": 0.13838765122978425,
-    "top1_accuracy": 0.5013878094815144
+    "n_matches": 9127,
+    "log_loss": 1.0128558755112769,
+    "brier_score": 0.20173945620722397,
+    "rps": 0.13850637974361782,
+    "top1_accuracy": 0.5000547825134217
   },
   "calibration_directions": [
     "p_home",
@@ -19,30 +19,30 @@
   ],
   "calibration_gain": {
     "before": 0.5028,
-    "after": 0.5179,
-    "delta": 0.0151,
-    "n_test": 1788
+    "after": 0.5199,
+    "delta": 0.0171,
+    "n_test": 1808
   },
   "delta_vs_baseline": {
     "log_loss": {
-      "baseline": 1.012,
-      "current": 1.0126,
-      "change": 0.0006
+      "baseline": 1.0126,
+      "current": 1.0129,
+      "change": 0.0003
     },
     "rps": {
-      "baseline": 0.1383,
-      "current": 0.1384,
+      "baseline": 0.1384,
+      "current": 0.1385,
       "change": 0.0001
     },
     "brier_score": {
-      "baseline": 0.2015,
-      "current": 0.2016,
+      "baseline": 0.2016,
+      "current": 0.2017,
       "change": 0.0001
     },
     "top1_accuracy": {
-      "baseline": 0.5015,
-      "current": 0.5014,
-      "change": -0.0001
+      "baseline": 0.5014,
+      "current": 0.5001,
+      "change": -0.0013
     }
   },
   "unmapped_teams": []
